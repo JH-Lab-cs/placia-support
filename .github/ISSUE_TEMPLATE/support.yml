@@ -1,0 +1,82 @@
+name: Placia support request
+description: Report a reproducible Placia problem without sharing personal photo data.
+title: "[Support] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not attach photos, private screenshots, exact locations, filenames, photo identifiers, or diagnostic exports.
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Preferred response language
+      options:
+        - English
+        - 한국어
+    validations:
+      required: true
+
+  - type: input
+    id: placia-version
+    attributes:
+      label: Placia version
+      description: Find this value at the bottom of Placia Settings.
+      placeholder: "0.1.0 (1)"
+    validations:
+      required: true
+
+  - type: input
+    id: ios-version
+    attributes:
+      label: iOS or iPadOS version
+      placeholder: "iOS 18.5"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: photo-access
+    attributes:
+      label: Photos access
+      options:
+        - Full Access
+        - Limited Access
+        - No Access
+        - Restricted
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the visible behavior without including private photo details.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy-confirmation
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I have not included photos, private screenshots, exact locations, filenames, photo identifiers, or diagnostic exports.
+          required: true
